@@ -3,6 +3,8 @@
 <p align="center">L'Escriptori net amb un clic.</p>
 <p align="center"><a href="README.md">English</a></p>
 
+<p align="center"><a href="https://buy.stripe.com/eVq28qdPi7Mh9o56DX24000"><img src="assets/coffee.ca.svg" width="278" alt="Convida'ns a un cafè"></a></p>
+
 <p align="center"><img src="assets/before-after.png" width="760" alt="L'Escriptori abans i després d'endreçar-lo"></p>
 
 App nativa per a Mac.

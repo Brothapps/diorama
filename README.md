@@ -3,6 +3,8 @@
 <p align="center">A tidy Desktop in one click.</p>
 <p align="center"><a href="README.ca.md">Català</a></p>
 
+<p align="center"><a href="https://buy.stripe.com/eVq28qdPi7Mh9o56DX24000"><img src="assets/coffee.svg" width="236" alt="Buy us a coffee"></a></p>
+
 <p align="center"><img src="assets/before-after.png" width="760" alt="Before and after tidying the Desktop"></p>
 
 A native Mac app. The interface is currently in Catalan only; translations are welcome.
