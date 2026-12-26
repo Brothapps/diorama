@@ -11,10 +11,10 @@ A native Mac app. In Catalan, Spanish, English, French, German and Japanese: it 
 
 ## What it does
 
-- **Tidy** ("Endreça") moves the loose files on your Desktop to `Desktop/Diorama`, into folders by type: screenshots, images, videos, audio, documents, code, archives and others.
-- **Undo** ("Desfés") puts everything back where it was.
+- **Tidy** moves the loose files on your Desktop to `Desktop/Diorama`, into folders by type: captures, images, videos, audio, documents, code, archives and others.
+- **Undo** puts everything back where it was.
 - **Click a coloured box** to leave that type of file on the Desktop.
-- **Keep it tidy** ("Mantén-lo net") puts away on its own whatever has been there for more than a day, while Diorama is open.
+- **Keep it tidy** puts away on its own whatever has been there for more than a day, while Diorama is open.
 
 ## How it stays safe
 
