@@ -4,14 +4,14 @@ import UniformTypeIdentifiers
 enum Kind: Int, CaseIterable, Codable, Identifiable {
     case captures, images, video, audio, documents, code, archives, other
     var id: Int { rawValue }
-    var label: String { ["Captures", "Imatges", "Vídeos", "Àudio", "Documents", "Codi", "Arxius", "Altres"][rawValue] }
+    var label: String { [L("Captures"), L("Imatges"), L("Vídeos"), L("Àudio"), L("Documents"), L("Codi"), L("Arxius"), L("Altres")][rawValue] }
     var icon: String { ["camera.viewfinder", "photo.fill", "film.fill", "music.note", "doc.text.fill", "chevron.left.forwardslash.chevron.right", "archivebox.fill", "square.stack.fill"][rawValue] }
 
     static func of(_ u: URL, package: Bool) -> Kind {
-        let n = u.lastPathComponent.lowercased(), e = u.pathExtension.lowercased()
+        let n = u.lastPathComponent.precomposedStringWithCanonicalMapping.lowercased(), e = u.pathExtension.lowercased()
         // macOS marks its own screenshots, whatever the language of the system
         if getxattr(u.path, "com.apple.metadata:kMDItemIsScreenCapture", nil, 0, 0, 0) > 0 { return .captures }
-        if ["captura de pantalla", "captura de ", "screenshot", "screen shot", "screen recording", "gravació de pantalla", "grabación de pantalla", "cleanshot"].contains(where: n.hasPrefix) { return .captures }
+        if ["captura de pantalla", "captura de ", "screenshot", "screen shot", "screen recording", "gravació de pantalla", "grabación de pantalla", "capture d'écran", "capture d’écran", "enregistrement de l", "bildschirmfoto", "bildschirmaufnahme", "スクリーンショット", "画面収録", "cleanshot"].contains(where: n.hasPrefix) { return .captures }
         if ["dmg", "pkg", "zip", "rar", "7z", "tar", "gz", "tgz", "xz", "bz2", "iso", "xip", "app"].contains(e) { return .archives }
         if ["swift", "js", "ts", "tsx", "jsx", "py", "rb", "go", "rs", "c", "h", "cpp", "m", "java", "kt", "sh", "json", "yml", "yaml", "toml", "css", "html", "sql", "xml", "log", "ipynb", "patch", "diff"].contains(e) { return .code }
         if ["md", "txt", "csv", "tsv", "rtf", "pages", "numbers", "key", "doc", "docx", "xls", "xlsx", "ppt", "pptx", "odt", "ods", "epub", "pdf"].contains(e) { return .documents }

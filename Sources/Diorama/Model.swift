@@ -63,8 +63,8 @@ import SwiftUI
         sheets = what.prefix(140).enumerated().map { Sheet(id: $0.offset, kind: $0.element.kind, seed: $0.offset) }; flight = (Date(), true)
         Task { let r = await Task.detached(priority: .userInitiated) { Result { try t.tidy(what) } }.value
             try? await Task.sleep(nanoseconds: UInt64(Self.flightTime * 1e9)); flight = nil; busy = false
-            switch r { case .success(let x): if x.failed > 0 { message = "\(x.failed) no s'han pogut moure i es queden on eren." }
-                       case .failure(let e): message = "No s'ha pogut endreçar: \(e.localizedDescription)" }
+            switch r { case .success(let x): if x.failed > 0 { message = L("\(x.failed) no s'han pogut moure i es queden on eren.") }
+                       case .failure(let e): message = L("No s'ha pogut endreçar: \(e.localizedDescription)") }
             await refresh(history: true); malloc_zone_pressure_relief(nil, 0) }
     }
     func undo() {
@@ -72,8 +72,8 @@ import SwiftUI
         sheets = l.moves.prefix(140).enumerated().map { Sheet(id: $0.offset, kind: $0.element.kind, seed: $0.offset) }; flight = (Date(), false)
         Task { let r = await Task.detached(priority: .userInitiated) { Result { try t.undo() } }.value
             try? await Task.sleep(nanoseconds: UInt64(Self.flightTime * 1e9)); flight = nil; busy = false
-            switch r { case .success(let x): if x.missing > 0 { message = "\(x.missing) ja no eren a la carpeta Diorama." }
-                       case .failure(let e): message = "No s'ha pogut desfer: \(e.localizedDescription)" }
+            switch r { case .success(let x): if x.missing > 0 { message = L("\(x.missing) ja no eren a la carpeta Diorama.") }
+                       case .failure(let e): message = L("No s'ha pogut desfer: \(e.localizedDescription)") }
             await refresh(history: true); malloc_zone_pressure_relief(nil, 0) }
     }
     func openBox() { NSWorkspace.shared.open(FileManager.default.fileExists(atPath: tidier.box.path) ? tidier.box : tidier.desk) }

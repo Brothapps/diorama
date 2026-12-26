@@ -7,7 +7,7 @@
 
 <p align="center"><img src="assets/before-after.png" width="760" alt="Before and after tidying the Desktop"></p>
 
-A native Mac app. The interface is currently in Catalan only; translations are welcome.
+A native Mac app. In Catalan, Spanish, English, French, German and Japanese: it follows the language of your Mac.
 
 ## What it does
 
@@ -42,6 +42,8 @@ The test uses a pretend Desktop inside the folder you give it, never yours.
 mkdir -p /tmp/test/Escriptori
 dist/Diorama.app/Contents/MacOS/Diorama --selftest /tmp/test
 ```
+
+The texts live in `Sources/*/Resources/<language>.lproj`. `python3 tools/strings.py` checks that no translation is missing.
 
 ## Related apps
 

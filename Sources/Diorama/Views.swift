@@ -28,27 +28,28 @@ struct MainView: View {
     }
     private var n: Int { m.going.count }
     private var title: String {
-        if m.denied { return "No puc veure l'Escriptori" }
-        if m.busy { return m.flight?.into == false ? "Tornant-ho a lloc…" : "Endreçant…" }
-        if m.items.isEmpty { return "Escriptori net" }
-        return n == 0 ? "Tot es queda on és" : n == 1 ? "1 fitxer per endreçar" : "\(n) fitxers per endreçar"
+        if m.denied { return L("No puc veure l'Escriptori") }
+        if m.busy { return m.flight?.into == false ? L("Tornant-ho a lloc…") : L("Endreçant…") }
+        if m.items.isEmpty { return L("Escriptori net") }
+        return n == 0 ? L("Tot es queda on és") : n == 1 ? L("1 fitxer per endreçar") : L("\(n) fitxers per endreçar")
     }
     private var subtitle: String {
-        if m.denied { return "Dona permís a Diorama a Configuració › Privadesa i seguretat › Fitxers i carpetes." }
+        if m.denied { return L("Dona permís a Diorama a Configuració › Privadesa i seguretat › Fitxers i carpetes.") }
         if m.busy { return " " }
-        if m.showsLast, let l = m.last { return "\(l.moves.count == 1 ? "1 fitxer desat" : "\(l.moves.count) fitxers desats") a la carpeta Diorama. No s'ha esborrat res." }
-        if m.items.isEmpty { return "No hi ha cap fitxer solt." }
-        if n == 0 { return "Clica una caixa de color per tornar-la a incloure." }
-        return "\(bytes(m.going.reduce(0) { $0 + $1.size })) aniran a la carpeta Diorama de l'Escriptori." + (m.folders > 0 ? " \(m.folders == 1 ? "La teva carpeta no es toca" : "Les teves \(m.folders) carpetes no es toquen")." : "")
+        if m.showsLast, let l = m.last { return l.moves.count == 1 ? L("1 fitxer desat a la carpeta Diorama. No s'ha esborrat res.") : L("\(l.moves.count) fitxers desats a la carpeta Diorama. No s'ha esborrat res.") }
+        if m.items.isEmpty { return L("No hi ha cap fitxer solt.") }
+        if n == 0 { return L("Clica una caixa de color per tornar-la a incloure.") }
+        let all = bytes(m.going.reduce(0) { $0 + $1.size })
+        return m.folders == 0 ? L("\(all) aniran a la carpeta Diorama de l'Escriptori.") : m.folders == 1 ? L("\(all) aniran a la carpeta Diorama de l'Escriptori. La teva carpeta no es toca.") : L("\(all) aniran a la carpeta Diorama de l'Escriptori. Les teves \(m.folders) carpetes no es toquen.")
     }
     @ViewBuilder private var action: some View {
-        if m.denied { Big("Obre Configuració", "lock.open.fill", Kind.images.color) { Model.openPrivacy() } }
+        if m.denied { Big(L("Obre Configuració"), "lock.open.fill", Kind.images.color) { Model.openPrivacy() } }
         else if m.showsLast && !m.busy {
-            HStack(spacing: 10) { Big("Obre la carpeta", "folder.fill", Kind.captures.color) { m.openBox() }.spot(prefix + "open"); Big("Desfés", "arrow.uturn.backward", .white.opacity(0.16)) { m.undo() }.spot(prefix + "undo") }
+            HStack(spacing: 10) { Big(L("Obre la carpeta"), "folder.fill", Kind.captures.color) { m.openBox() }.spot(prefix + "open"); Big(L("Desfés"), "arrow.uturn.backward", .white.opacity(0.16)) { m.undo() }.spot(prefix + "undo") }
         } else {
             HStack(spacing: 10) {
-                Big("Endreça", "sparkles", Kind.documents.color) { m.tidy() }.disabled(m.busy || n == 0).opacity(m.busy || n == 0 ? 0.4 : 1).spot(prefix + "tidy")
-                if m.last != nil && !m.busy { Big("Desfés l'última", "arrow.uturn.backward", .white.opacity(0.16)) { m.undo() }.spot(prefix + "undo") }
+                Big(L("Endreça"), "sparkles", Kind.documents.color) { m.tidy() }.disabled(m.busy || n == 0).opacity(m.busy || n == 0 ? 0.4 : 1).spot(prefix + "tidy")
+                if m.last != nil && !m.busy { Big(L("Desfés l'última"), "arrow.uturn.backward", .white.opacity(0.16)) { m.undo() }.spot(prefix + "undo") }
             }
         }
     }
@@ -78,17 +79,17 @@ struct Boxes: View {
                             Image(systemName: k.icon).font(.system(size: 17, weight: .semibold)).foregroundStyle(.white).frame(width: 44, height: 44).background(off ? AnyShapeStyle(.white.opacity(0.10)) : AnyShapeStyle(k.color.gradient), in: RoundedRectangle(cornerRadius: 11, style: .continuous))
                             Text("\(n)").font(.system(size: 11, weight: .bold).monospacedDigit()).foregroundStyle(.black.opacity(0.85)).padding(.horizontal, 5).frame(minWidth: 18, minHeight: 18).background(.white, in: Capsule()).offset(x: 8, y: -6)
                         }
-                        Text(k.label).font(.system(size: 11, weight: .medium)).lineLimit(1).fixedSize()
-                        Text(off ? "es queda" : " ").font(.system(size: 10)).foregroundStyle(.white.opacity(0.6))
+                        Text(k.label).font(.system(size: 10.5, weight: .medium)).lineLimit(1).minimumScaleFactor(0.7).frame(height: 14)
+                        Text(off ? L("es queda") : " ").font(.system(size: 10)).lineLimit(1).foregroundStyle(.white.opacity(0.6))
                     }.opacity(off ? 0.55 : 1).frame(maxWidth: .infinity).contentShape(Rectangle())
                 }.buttonStyle(.plain).allowsHitTesting(!m.busy).help(tip(k, off)).spot(prefix + "box\(k.rawValue)")
             }
         }
     }
     private func tip(_ k: Kind, _ off: Bool) -> String {
-        if m.showsLast { return "\(k.label): desats a la carpeta Diorama" }
+        if m.showsLast { return L("\(k.label): desats a la carpeta Diorama") }
         let f = m.items.filter { $0.kind == k }.map(\.url.lastPathComponent)
-        return f.prefix(10).joined(separator: "\n") + (f.count > 10 ? "\ni \(f.count - 10) més" : "") + "\n\n" + (off ? "Clica per endreçar-los" : "Clica per deixar-los a l'Escriptori")
+        return f.prefix(10).joined(separator: "\n") + (f.count > 10 ? "\n" + L("i \(f.count - 10) més") : "") + "\n\n" + (off ? L("Clica per endreçar-los") : L("Clica per deixar-los a l'Escriptori"))
     }
 }
 
@@ -97,7 +98,7 @@ struct Scene: View {
     @ObservedObject var m: Model
     var body: some View {
         TimelineView(.animation(paused: m.flight == nil)) { tl in Canvas { g, s in draw(&g, s, tl.date) } }
-            .accessibilityElement().accessibilityLabel(m.items.isEmpty ? "Escriptori net" : "\(m.items.count) fitxers escampats")
+            .accessibilityElement().accessibilityLabel(m.items.isEmpty ? L("Escriptori net") : L("\(m.items.count) fitxers escampats"))
     }
     private func rnd(_ i: Int, _ k: Int) -> CGFloat { var x = UInt64(bitPattern: Int64(i * 7919 + k * 104_729 + 17)); x ^= x >> 12; x &*= 0x2545F4914F6CDD1D; x ^= x >> 27; x &*= 0x9E3779B97F4A7C15; return CGFloat(x >> 40) / CGFloat(1 << 24) }
     private func draw(_ g: inout GraphicsContext, _ s: CGSize, _ now: Date) {
