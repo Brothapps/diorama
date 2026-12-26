@@ -24,7 +24,11 @@ App nativa per a Mac. En català, castellà, anglès, francès, alemany i japon�
 
 ## Instal·lar
 
-Encara no hi ha cap descàrrega: te la compiles tu, amb una sola ordre. Cal macOS 14 o posterior i les eines de Swift (`xcode-select --install`).
+**[Descarrega Diorama](https://github.com/Brothapps/diorama/releases/latest/download/Diorama.dmg)**, obre el fitxer i arrossega Diorama a Aplicacions. Cal macOS 14 o posterior, i va tant amb Apple Silicon com amb Intel. Està signada i revisada per Apple.
+
+### Compila-la tu
+
+Es fa amb una sola ordre. Cal macOS 14 o posterior i les eines de Swift (`xcode-select --install`).
 
 ```bash
 git clone https://github.com/Brothapps/diorama.git

@@ -24,7 +24,11 @@ A native Mac app. In Catalan, Spanish, English, French, German and Japanese: it 
 
 ## Install
 
-There is no download yet: you build it yourself. It takes one command. It needs macOS 14 or later and the Swift tools (`xcode-select --install`).
+**[Download Diorama](https://github.com/Brothapps/diorama/releases/latest/download/Diorama.dmg)**, open the file and drag Diorama to Applications. It needs macOS 14 or later and works on Apple Silicon and Intel Macs. It is signed and checked by Apple.
+
+### Build it yourself
+
+It takes one command. It needs macOS 14 or later and the Swift tools (`xcode-select --install`).
 
 ```bash
 git clone https://github.com/Brothapps/diorama.git
