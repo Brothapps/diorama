@@ -17,6 +17,7 @@ final class Host<V: View>: NSHostingView<V> { override func acceptsFirstMouse(fo
         if quiet, args.count > 1 { let d = URL(fileURLWithPath: args[1]); model = Model(desk: d.appendingPathComponent("Escriptori"), support: d.appendingPathComponent("support"), store: UserDefaults(suiteName: "app.panorama.diorama.selftest")!) }
         else { model = Model(desk: fm.urls(for: .desktopDirectory, in: .userDomainMask)[0], support: fm.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0].appendingPathComponent("Diorama"), store: .standard) }
         window = NSWindow(contentRect: NSRect(x: 0, y: 0, width: 440, height: 560), styleMask: [.titled, .closable, .miniaturizable, .fullSizeContentView], backing: .buffered, defer: false)
+        Updates.shared.start(window)
         window.title = "Diorama"; window.titlebarAppearsTransparent = true; window.titleVisibility = .hidden; window.isReleasedWhenClosed = false; window.isMovableByWindowBackground = true; window.backgroundColor = NSColor(back); window.delegate = self
         let h = Host(rootView: MainView(m: model).padding(.top, 14)); h.sizingOptions = [.preferredContentSize, .minSize, .maxSize, .intrinsicContentSize]; h.safeAreaRegions = []; window.contentView = h; window.setContentSize(h.fittingSize); window.center()
         panel = Panel(contentRect: .zero, styleMask: [.borderless, .nonactivatingPanel], backing: .buffered, defer: true)
@@ -59,7 +60,7 @@ final class Host<V: View>: NSHostingView<V> { override func acceptsFirstMouse(fo
     private func menu() {
         let main = NSMenu(); func add(_ t: String, _ it: [NSMenuItem]) { let i = NSMenuItem(), s = NSMenu(title: t); it.forEach(s.addItem); i.submenu = s; main.addItem(i) }
         func mk(_ t: String, _ a: Selector, _ k: String, _ mine: Bool = false) -> NSMenuItem { let i = NSMenuItem(title: t, action: a, keyEquivalent: k); if mine { i.target = self }; return i }
-        add("Diorama", [Links.shared.aboutItem, .separator(), mk(L("Amaga Diorama"), #selector(NSApplication.hide(_:)), "h"), mk(L("Surt de Diorama"), #selector(NSApplication.terminate(_:)), "q")])
+        add("Diorama", [Links.shared.aboutItem] + Updates.shared.items + [.separator(), mk(L("Amaga Diorama"), #selector(NSApplication.hide(_:)), "h"), mk(L("Surt de Diorama"), #selector(NSApplication.terminate(_:)), "q")])
         add(L("Escriptori"), [mk(L("Endreça"), #selector(tidy), "e", true), mk(L("Desfés"), #selector(undo), "z", true), mk(L("Obre la carpeta Diorama"), #selector(openBox), "o", true)])
         add(L("Idioma"), LanguageMenu.shared.items); add(L("Finestra"), [mk(L("Tanca"), #selector(NSWindow.performClose(_:)), "w"), mk(L("Minimitza"), #selector(NSWindow.performMiniaturize(_:)), "m")]); add(L("Ajuda"), Links.shared.items); NSApp.mainMenu = main
     }

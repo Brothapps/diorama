@@ -13,6 +13,8 @@
 "Altres" = "Andere";
 "Amaga Diorama" = "Diorama ausblenden";
 "Arxius" = "Archive";
+"Avisa'm de versions noves" = "Über neue Versionen informieren";
+"Baixa la versió %@" = "Version %@ laden";
 "Cal tornar a obrir l'app per canviar l'idioma." = "Die App muss neu geöffnet werden, um die Sprache zu ändern.";
 "Captures" = "Screens";
 "Clica per deixar-los a l'Escriptori" = "Klicken, um sie auf dem Schreibtisch zu lassen";
@@ -49,6 +51,7 @@
 "Quant a Diorama" = "Über Diorama";
 "Surt de Diorama" = "Diorama beenden";
 "Tanca" = "Schließen";
+"Tens l'última versió" = "Du hast die neueste Version";
 "Torna-la a obrir" = "Neu öffnen";
 "Tornant-ho a lloc…" = "Wird zurückgelegt…";
 "Tot es queda on és" = "Alles bleibt, wo es ist";

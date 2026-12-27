@@ -13,6 +13,8 @@
 "Altres" = "Autres";
 "Amaga Diorama" = "Masquer Diorama";
 "Arxius" = "Archives";
+"Avisa'm de versions noves" = "Me prévenir des nouvelles versions";
+"Baixa la versió %@" = "Télécharger la version %@";
 "Cal tornar a obrir l'app per canviar l'idioma." = "L'app doit être rouverte pour changer de langue.";
 "Captures" = "Captures";
 "Clica per deixar-los a l'Escriptori" = "Cliquez pour les laisser sur le Bureau";
@@ -49,6 +51,7 @@
 "Quant a Diorama" = "À propos de Diorama";
 "Surt de Diorama" = "Quitter Diorama";
 "Tanca" = "Fermer";
+"Tens l'última versió" = "Tu as la dernière version";
 "Torna-la a obrir" = "Rouvrir";
 "Tornant-ho a lloc…" = "Remise en place…";
 "Tot es queda on és" = "Tout reste en place";

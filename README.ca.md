@@ -5,7 +5,7 @@
 
 <p align="center"><a href="https://buy.stripe.com/eVq28qdPi7Mh9o56DX24000"><img src="assets/coffee.ca.svg" width="278" alt="Convida'ns a un cafè"></a></p>
 
-<p align="center"><img src="assets/before-after.png" width="760" alt="L'Escriptori abans i després d'endreçar-lo"></p>
+<p align="center"><img src="assets/ca/before-after.png" width="760" alt="L'Escriptori abans i després d'endreçar-lo"></p>
 
 App nativa per a Mac. En català, castellà, anglès, francès, alemany i japonès: segueix l'idioma del Mac. Al menú Idioma de l'app en pots triar un altre.
 
@@ -20,7 +20,7 @@ App nativa per a Mac. En català, castellà, anglès, francès, alemany i japon�
 
 - No esborra ni sobreescriu mai cap fitxer. Si n'hi ha dos amb el mateix nom, es queden tots dos.
 - No toca les carpetes, els àlies, els fitxers ocults ni les baixades a mitges.
-- No es connecta a internet.
+- L'única connexió que fa: un cop al dia pregunta a GitHub si hi ha una versió nova, sense enviar res sobre tu, i ho pots desactivar al menú de l'app.
 
 ## Instal·lar
 

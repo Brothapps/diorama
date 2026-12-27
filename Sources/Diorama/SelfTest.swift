@@ -18,6 +18,7 @@ import AppKit
     private func settle() async { var k = 0; await wait(0.3); while d.model.busy && k < 60 { await wait(0.1); k += 1 }; await wait(0.6) }
 
     func run() { Task { @MainActor in
+        check(Updates.newer("1.0.10", than: "1.0.9") && !Updates.newer("1.0.2", than: "1.0.2") && !Updates.newer("1.0.1", than: "1.0.2") && !Updates.newer("x", than: "1"), "only a higher number is a new version")
         do { let d = "app.panorama.selftest.language"; LanguageMenu.choose("ja", d); let ja = LanguageMenu.chosen(d); LanguageMenu.choose(nil, d); check(ja == "ja" && LanguageMenu.chosen(d) == nil, "the chosen language is kept, and forgotten when asked") }
         let fm = FileManager.default, m = d.model!, w = d.window!
         let watch = NotificationCenter.default.addObserver(forName: NSApplication.didBecomeActiveNotification, object: nil, queue: .main) { _ in print("FAIL took the focus") }; defer { _ = watch }

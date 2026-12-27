@@ -13,6 +13,8 @@
 "Altres" = "その他";
 "Amaga Diorama" = "Dioramaを非表示";
 "Arxius" = "圧縮";
+"Avisa'm de versions noves" = "新しいバージョンを知らせる";
+"Baixa la versió %@" = "バージョン%@をダウンロード";
 "Cal tornar a obrir l'app per canviar l'idioma." = "言語を変更するには、アプリを開き直す必要があります。";
 "Captures" = "スクショ";
 "Clica per deixar-los a l'Escriptori" = "クリックするとデスクトップに残します";
@@ -49,6 +51,7 @@
 "Quant a Diorama" = "Dioramaについて";
 "Surt de Diorama" = "Dioramaを終了";
 "Tanca" = "閉じる";
+"Tens l'última versió" = "最新バージョンです";
 "Torna-la a obrir" = "開き直す";
 "Tornant-ho a lloc…" = "元に戻しています…";
 "Tot es queda on és" = "すべてそのまま残します";
