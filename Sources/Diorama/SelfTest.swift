@@ -22,6 +22,8 @@ import AppKit
         do { let d = "app.panorama.selftest.language"; LanguageMenu.choose("ja", d); let ja = LanguageMenu.chosen(d); LanguageMenu.choose(nil, d); check(ja == "ja" && LanguageMenu.chosen(d) == nil, "the chosen language is kept, and forgotten when asked") }
         let fm = FileManager.default, m = d.model!, w = d.window!
         let watch = NotificationCenter.default.addObserver(forName: NSApplication.didBecomeActiveNotification, object: nil, queue: .main) { _ in print("FAIL took the focus") }; defer { _ = watch }
+        // A panel can take the keyboard without its app ever becoming active
+        let keys = NotificationCenter.default.addObserver(forName: NSWindow.didBecomeKeyNotification, object: nil, queue: .main) { _ in print("FAIL took the keyboard") }; defer { _ = keys }
         guard fm.fileExists(atPath: desk.path), state().isEmpty else { print("Give me a folder holding an empty «Escriptori»"); exit(1) }
         await wait(0.8); check(m.items.isEmpty && !m.denied, "an empty desktop is clean"); snap(w, "0-buit")
         for i in 1...9 { put("Captura de pantalla 2026-12-\(10 + i) a les 10.3\(i).png") }
