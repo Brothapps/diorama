@@ -61,7 +61,7 @@ final class Host<V: View>: NSHostingView<V> { override func acceptsFirstMouse(fo
         func mk(_ t: String, _ a: Selector, _ k: String, _ mine: Bool = false) -> NSMenuItem { let i = NSMenuItem(title: t, action: a, keyEquivalent: k); if mine { i.target = self }; return i }
         add("Diorama", [Links.shared.aboutItem, .separator(), mk(L("Amaga Diorama"), #selector(NSApplication.hide(_:)), "h"), mk(L("Surt de Diorama"), #selector(NSApplication.terminate(_:)), "q")])
         add(L("Escriptori"), [mk(L("Endreça"), #selector(tidy), "e", true), mk(L("Desfés"), #selector(undo), "z", true), mk(L("Obre la carpeta Diorama"), #selector(openBox), "o", true)])
-        add(L("Finestra"), [mk(L("Tanca"), #selector(NSWindow.performClose(_:)), "w"), mk(L("Minimitza"), #selector(NSWindow.performMiniaturize(_:)), "m")]); add(L("Ajuda"), Links.shared.items); NSApp.mainMenu = main
+        add(L("Idioma"), LanguageMenu.shared.items); add(L("Finestra"), [mk(L("Tanca"), #selector(NSWindow.performClose(_:)), "w"), mk(L("Minimitza"), #selector(NSWindow.performMiniaturize(_:)), "m")]); add(L("Ajuda"), Links.shared.items); NSApp.mainMenu = main
     }
 }
 

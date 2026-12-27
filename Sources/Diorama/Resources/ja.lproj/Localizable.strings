@@ -13,6 +13,7 @@
 "Altres" = "その他";
 "Amaga Diorama" = "Dioramaを非表示";
 "Arxius" = "圧縮";
+"Cal tornar a obrir l'app per canviar l'idioma." = "言語を変更するには、アプリを開き直す必要があります。";
 "Captures" = "スクショ";
 "Clica per deixar-los a l'Escriptori" = "クリックするとデスクトップに残します";
 "Clica per endreçar-los" = "クリックすると片付けます";
@@ -25,15 +26,18 @@
 "Desfés l'última" = "前回を取り消す";
 "Documents" = "書類";
 "Dona permís a Diorama a Configuració › Privadesa i seguretat › Fitxers i carpetes." = "システム設定 › プライバシーとセキュリティ › ファイルとフォルダで、Dioramaを許可してください。";
+"El del Mac" = "Macと同じ";
 "Endreça" = "片付ける";
 "Endreça sol el que faci més d'un dia que hi és" = "1日以上置かれたものを自動で片付けます";
 "Endreçant…" = "片付けています…";
 "Escriptori" = "デスクトップ";
 "Escriptori net" = "デスクトップはきれいです";
 "Finestra" = "ウインドウ";
+"Idioma" = "言語";
 "Imatges" = "画像";
 "Mantén-lo net" = "きれいに保つ";
 "Minimitza" = "しまう";
+"Més tard" = "あとで";
 "No hi ha cap fitxer solt." = "散らばったファイルはありません。";
 "No puc veure l'Escriptori" = "デスクトップを表示できません";
 "No s'ha pogut desfer: %@" = "取り消せませんでした: %@";
@@ -45,6 +49,7 @@
 "Quant a Diorama" = "Dioramaについて";
 "Surt de Diorama" = "Dioramaを終了";
 "Tanca" = "閉じる";
+"Torna-la a obrir" = "開き直す";
 "Tornant-ho a lloc…" = "元に戻しています…";
 "Tot es queda on és" = "すべてそのまま残します";
 "Vídeos" = "ビデオ";

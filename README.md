@@ -7,7 +7,7 @@
 
 <p align="center"><img src="assets/before-after.png" width="760" alt="Before and after tidying the Desktop"></p>
 
-A native Mac app. In Catalan, Spanish, English, French, German and Japanese: it follows the language of your Mac.
+A native Mac app. In Catalan, Spanish, English, French, German and Japanese: it follows the language of your Mac. You can pick another one in the app's Language menu.
 
 ## What it does
 

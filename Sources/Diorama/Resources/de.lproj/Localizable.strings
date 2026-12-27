@@ -13,6 +13,7 @@
 "Altres" = "Andere";
 "Amaga Diorama" = "Diorama ausblenden";
 "Arxius" = "Archive";
+"Cal tornar a obrir l'app per canviar l'idioma." = "Die App muss neu geöffnet werden, um die Sprache zu ändern.";
 "Captures" = "Screens";
 "Clica per deixar-los a l'Escriptori" = "Klicken, um sie auf dem Schreibtisch zu lassen";
 "Clica per endreçar-los" = "Klicken, um sie aufzuräumen";
@@ -25,15 +26,18 @@
 "Desfés l'última" = "Letztes rückgängig";
 "Documents" = "Dokumente";
 "Dona permís a Diorama a Configuració › Privadesa i seguretat › Fitxers i carpetes." = "Erlaube Diorama in Systemeinstellungen › Datenschutz & Sicherheit › Dateien & Ordner.";
+"El del Mac" = "Wie der Mac";
 "Endreça" = "Aufräumen";
 "Endreça sol el que faci més d'un dia que hi és" = "Räumt von selbst auf, was länger als einen Tag liegt";
 "Endreçant…" = "Wird aufgeräumt…";
 "Escriptori" = "Schreibtisch";
 "Escriptori net" = "Schreibtisch aufgeräumt";
 "Finestra" = "Fenster";
+"Idioma" = "Sprache";
 "Imatges" = "Bilder";
 "Mantén-lo net" = "Ordentlich halten";
 "Minimitza" = "Im Dock ablegen";
+"Més tard" = "Später";
 "No hi ha cap fitxer solt." = "Keine losen Dateien.";
 "No puc veure l'Escriptori" = "Ich kann den Schreibtisch nicht sehen";
 "No s'ha pogut desfer: %@" = "Rückgängig nicht möglich: %@";
@@ -45,6 +49,7 @@
 "Quant a Diorama" = "Über Diorama";
 "Surt de Diorama" = "Diorama beenden";
 "Tanca" = "Schließen";
+"Torna-la a obrir" = "Neu öffnen";
 "Tornant-ho a lloc…" = "Wird zurückgelegt…";
 "Tot es queda on és" = "Alles bleibt, wo es ist";
 "Vídeos" = "Videos";

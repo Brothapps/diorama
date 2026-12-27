@@ -13,6 +13,7 @@
 "Altres" = "Altres";
 "Amaga Diorama" = "Amaga Diorama";
 "Arxius" = "Arxius";
+"Cal tornar a obrir l'app per canviar l'idioma." = "Cal tornar a obrir l'app per canviar l'idioma.";
 "Captures" = "Captures";
 "Clica per deixar-los a l'Escriptori" = "Clica per deixar-los a l'Escriptori";
 "Clica per endreçar-los" = "Clica per endreçar-los";
@@ -25,15 +26,18 @@
 "Desfés l'última" = "Desfés l'última";
 "Documents" = "Documents";
 "Dona permís a Diorama a Configuració › Privadesa i seguretat › Fitxers i carpetes." = "Dona permís a Diorama a Configuració › Privadesa i seguretat › Fitxers i carpetes.";
+"El del Mac" = "El del Mac";
 "Endreça" = "Endreça";
 "Endreça sol el que faci més d'un dia que hi és" = "Endreça sol el que faci més d'un dia que hi és";
 "Endreçant…" = "Endreçant…";
 "Escriptori" = "Escriptori";
 "Escriptori net" = "Escriptori net";
 "Finestra" = "Finestra";
+"Idioma" = "Idioma";
 "Imatges" = "Imatges";
 "Mantén-lo net" = "Mantén-lo net";
 "Minimitza" = "Minimitza";
+"Més tard" = "Més tard";
 "No hi ha cap fitxer solt." = "No hi ha cap fitxer solt.";
 "No puc veure l'Escriptori" = "No puc veure l'Escriptori";
 "No s'ha pogut desfer: %@" = "No s'ha pogut desfer: %@";
@@ -45,6 +49,7 @@
 "Quant a Diorama" = "Quant a Diorama";
 "Surt de Diorama" = "Surt de Diorama";
 "Tanca" = "Tanca";
+"Torna-la a obrir" = "Torna-la a obrir";
 "Tornant-ho a lloc…" = "Tornant-ho a lloc…";
 "Tot es queda on és" = "Tot es queda on és";
 "Vídeos" = "Vídeos";

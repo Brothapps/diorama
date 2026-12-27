@@ -7,7 +7,7 @@
 
 <p align="center"><img src="assets/before-after.png" width="760" alt="L'Escriptori abans i després d'endreçar-lo"></p>
 
-App nativa per a Mac. En català, castellà, anglès, francès, alemany i japonès: segueix l'idioma del Mac.
+App nativa per a Mac. En català, castellà, anglès, francès, alemany i japonès: segueix l'idioma del Mac. Al menú Idioma de l'app en pots triar un altre.
 
 ## Què fa
 

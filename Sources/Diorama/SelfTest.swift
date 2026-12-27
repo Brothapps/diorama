@@ -18,6 +18,7 @@ import AppKit
     private func settle() async { var k = 0; await wait(0.3); while d.model.busy && k < 60 { await wait(0.1); k += 1 }; await wait(0.6) }
 
     func run() { Task { @MainActor in
+        do { let d = "app.panorama.selftest.language"; LanguageMenu.choose("ja", d); let ja = LanguageMenu.chosen(d); LanguageMenu.choose(nil, d); check(ja == "ja" && LanguageMenu.chosen(d) == nil, "the chosen language is kept, and forgotten when asked") }
         let fm = FileManager.default, m = d.model!, w = d.window!
         let watch = NotificationCenter.default.addObserver(forName: NSApplication.didBecomeActiveNotification, object: nil, queue: .main) { _ in print("FAIL took the focus") }; defer { _ = watch }
         guard fm.fileExists(atPath: desk.path), state().isEmpty else { print("Give me a folder holding an empty «Escriptori»"); exit(1) }
