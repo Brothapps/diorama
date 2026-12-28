@@ -16,6 +16,7 @@
 "Avisa'm de versions noves" = "Avisa'm de versions noves";
 "Baixa la versió %@" = "Baixa la versió %@";
 "Cal tornar a obrir l'app per canviar l'idioma." = "Cal tornar a obrir l'app per canviar l'idioma.";
+"Cancel·la" = "Cancel·la";
 "Captures" = "Captures";
 "Clica per deixar-los a l'Escriptori" = "Clica per deixar-los a l'Escriptori";
 "Clica per endreçar-los" = "Clica per endreçar-los";
@@ -49,12 +50,14 @@
 "Obre la carpeta Diorama" = "Obre la carpeta Diorama";
 "Obre la finestra" = "Obre la finestra";
 "Quant a Diorama" = "Quant a Diorama";
+"Si només tanques la finestra, Diorama continua a la barra de menús." = "Si només tanques la finestra, Diorama continua a la barra de menús.";
 "Surt de Diorama" = "Surt de Diorama";
 "Tanca" = "Tanca";
 "Tens l'última versió" = "Tens l'última versió";
 "Torna-la a obrir" = "Torna-la a obrir";
 "Tornant-ho a lloc…" = "Tornant-ho a lloc…";
 "Tot es queda on és" = "Tot es queda on és";
+"Vols sortir de Diorama?" = "Vols sortir de Diorama?";
 "Vídeos" = "Vídeos";
 "es queda" = "es queda";
 "i %lld més" = "i %lld més";
