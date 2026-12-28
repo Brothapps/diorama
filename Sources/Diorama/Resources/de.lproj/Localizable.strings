@@ -16,6 +16,7 @@
 "Avisa'm de versions noves" = "Über neue Versionen informieren";
 "Baixa la versió %@" = "Version %@ laden";
 "Cal tornar a obrir l'app per canviar l'idioma." = "Die App muss neu geöffnet werden, um die Sprache zu ändern.";
+"Cancel·la" = "Abbrechen";
 "Captures" = "Screens";
 "Clica per deixar-los a l'Escriptori" = "Klicken, um sie auf dem Schreibtisch zu lassen";
 "Clica per endreçar-los" = "Klicken, um sie aufzuräumen";
@@ -49,12 +50,14 @@
 "Obre la carpeta Diorama" = "Ordner „Diorama“ öffnen";
 "Obre la finestra" = "Fenster öffnen";
 "Quant a Diorama" = "Über Diorama";
+"Si només tanques la finestra, Diorama continua a la barra de menús." = "Wenn du nur das Fenster schließt, bleibt Diorama in der Menüleiste.";
 "Surt de Diorama" = "Diorama beenden";
 "Tanca" = "Schließen";
 "Tens l'última versió" = "Du hast die neueste Version";
 "Torna-la a obrir" = "Neu öffnen";
 "Tornant-ho a lloc…" = "Wird zurückgelegt…";
 "Tot es queda on és" = "Alles bleibt, wo es ist";
+"Vols sortir de Diorama?" = "Möchtest du Diorama beenden?";
 "Vídeos" = "Videos";
 "es queda" = "bleibt";
 "i %lld més" = "und %lld weitere";

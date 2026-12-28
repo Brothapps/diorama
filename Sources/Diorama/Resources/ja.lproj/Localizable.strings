@@ -16,6 +16,7 @@
 "Avisa'm de versions noves" = "新しいバージョンを知らせる";
 "Baixa la versió %@" = "バージョン%@をダウンロード";
 "Cal tornar a obrir l'app per canviar l'idioma." = "言語を変更するには、アプリを開き直す必要があります。";
+"Cancel·la" = "キャンセル";
 "Captures" = "スクショ";
 "Clica per deixar-los a l'Escriptori" = "クリックするとデスクトップに残します";
 "Clica per endreçar-los" = "クリックすると片付けます";
@@ -49,12 +50,14 @@
 "Obre la carpeta Diorama" = "Dioramaフォルダを開く";
 "Obre la finestra" = "ウインドウを開く";
 "Quant a Diorama" = "Dioramaについて";
+"Si només tanques la finestra, Diorama continua a la barra de menús." = "ウインドウを閉じるだけなら、Dioramaはメニューバーに残ります。";
 "Surt de Diorama" = "Dioramaを終了";
 "Tanca" = "閉じる";
 "Tens l'última versió" = "最新バージョンです";
 "Torna-la a obrir" = "開き直す";
 "Tornant-ho a lloc…" = "元に戻しています…";
 "Tot es queda on és" = "すべてそのまま残します";
+"Vols sortir de Diorama?" = "Dioramaを終了しますか？";
 "Vídeos" = "ビデオ";
 "es queda" = "残す";
 "i %lld més" = "ほか%lld個";
