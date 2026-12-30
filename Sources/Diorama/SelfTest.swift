@@ -17,8 +17,18 @@ import AppKit
     private func put(_ n: String, _ s: String? = nil) { try? (s ?? n).write(to: desk.appendingPathComponent(n), atomically: true, encoding: .utf8) }
     private func settle() async { var k = 0; await wait(0.3); while d.model.busy && k < 60 { await wait(0.1); k += 1 }; await wait(0.6) }
 
+    /// `updates` at the end: asks the real GitHub, and a place where nobody answers.
+    private func updates() async {
+        let u = Updates.shared, real = u.source, store = UserDefaults.standard, was = store.object(forKey: "updates.version"); var said = ""; await wait(1); u.answer = { a in said = a.messageText; return .alertSecondButtonReturn }
+        u.source = URL(string: "http://127.0.0.1:9/")!; u.pretend = "1.0.0"; await u.lookNow(); check(said == L("No s'ha pogut preguntar a GitHub si hi ha una versió nova.") && u.version == nil, "without connection it says so: \(said)")
+        u.source = real; u.pretend = "999.0"; await u.lookNow(); check(said == L("Tens l'última versió") && u.version == nil, "with the latest one it says so: \(said)")
+        u.pretend = "1.0.0"; u.check(); await wait(2); check(u.version == nil, "it does not ask again and again"); u.tried = nil; u.check(); var k = 0; while u.version == nil && k < 100 { await wait(0.1); k += 1 }; check(u.version != nil, "on its own it finds the one on GitHub: \(u.version ?? "-")")
+        await u.lookNow(); check(said == L("Hi ha una versió nova de Diorama."), "and says so when asked: \(said)"); let i = NSMenuItem(title: "", action: nil, keyEquivalent: ""); _ = u.validateMenuItem(i); check(i.title == L("Baixa la versió \(u.version ?? "")"), "the menu offers it: \(i.title)")
+        check(d.window.titlebarAccessoryViewControllers.count == 1, "one button, however many times it looks"); store.set(was, forKey: "updates.version")
+    }
     func run() { Task { @MainActor in
         check(Updates.newer("1.0.10", than: "1.0.9") && !Updates.newer("1.0.2", than: "1.0.2") && !Updates.newer("1.0.1", than: "1.0.2") && !Updates.newer("x", than: "1"), "only a higher number is a new version")
+        if args.contains("updates") { await updates(); exit(0) }
         do { let d = "app.panorama.selftest.language"; LanguageMenu.choose("ja", d); let ja = LanguageMenu.chosen(d); LanguageMenu.choose(nil, d); check(ja == "ja" && LanguageMenu.chosen(d) == nil, "the chosen language is kept, and forgotten when asked") }
         let fm = FileManager.default, m = d.model!, w = d.window!
         let watch = NotificationCenter.default.addObserver(forName: NSApplication.didBecomeActiveNotification, object: nil, queue: .main) { _ in print("FAIL took the focus") }; defer { _ = watch }

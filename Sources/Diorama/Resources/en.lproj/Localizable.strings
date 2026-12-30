@@ -15,6 +15,7 @@
 "Arxius" = "Archives";
 "Avisa'm de versions noves" = "Tell me about new versions";
 "Baixa la versió %@" = "Download version %@";
+"Busca actualitzacions" = "Check for updates";
 "Cal tornar a obrir l'app per canviar l'idioma." = "The app has to reopen to change the language.";
 "Cancel·la" = "Cancel";
 "Captures" = "Captures";
@@ -24,6 +25,7 @@
 "Codi" = "Code";
 "Codi a GitHub" = "Code on GitHub";
 "Codi obert, fet per Brothapps S.L." = "Open source, made by Brothapps S.L.";
+"Comprova la connexió i torna-ho a provar." = "Check your connection and try again.";
 "Convida'ns a un cafè" = "Buy us a coffee";
 "Desfés" = "Undo";
 "Desfés l'última" = "Undo the last one";
@@ -36,6 +38,7 @@
 "Escriptori" = "Desktop";
 "Escriptori net" = "Tidy Desktop";
 "Finestra" = "Window";
+"Hi ha una versió nova de Diorama." = "There is a new version of Diorama.";
 "Idioma" = "Language";
 "Imatges" = "Images";
 "Mantén-lo net" = "Keep it tidy";
@@ -45,6 +48,7 @@
 "No puc veure l'Escriptori" = "I can't see your Desktop";
 "No s'ha pogut desfer: %@" = "Could not undo: %@";
 "No s'ha pogut endreçar: %@" = "Could not tidy: %@";
+"No s'ha pogut preguntar a GitHub si hi ha una versió nova." = "Could not ask GitHub whether there is a new version.";
 "Obre Configuració" = "Open Settings";
 "Obre la carpeta" = "Open the folder";
 "Obre la carpeta Diorama" = "Open the Diorama Folder";

@@ -20,7 +20,7 @@ A native Mac app. In Catalan, Spanish, English, French, German and Japanese: it 
 
 - It never deletes or overwrites a file. If two have the same name, both are kept.
 - It leaves folders, aliases, hidden files and unfinished downloads alone.
-- Its only connection: once a day it asks GitHub whether there is a new version, without sending anything about you, and you can turn that off in its menu.
+- Its only connection: when you open it or come back to it, and every hour while it is open, it asks GitHub whether there is a new version, without sending anything about you, and you can turn that off in its menu.
 
 ## Install
 

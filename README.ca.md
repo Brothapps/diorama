@@ -20,7 +20,7 @@ App nativa per a Mac. En català, castellà, anglès, francès, alemany i japon�
 
 - No esborra ni sobreescriu mai cap fitxer. Si n'hi ha dos amb el mateix nom, es queden tots dos.
 - No toca les carpetes, els àlies, els fitxers ocults ni les baixades a mitges.
-- L'única connexió que fa: un cop al dia pregunta a GitHub si hi ha una versió nova, sense enviar res sobre tu, i ho pots desactivar al menú de l'app.
+- L'única connexió que fa: quan l'obres o hi tornes, i cada hora mentre és oberta, pregunta a GitHub si hi ha una versió nova, sense enviar res sobre tu, i ho pots desactivar al menú de l'app.
 
 ## Instal·lar
 
